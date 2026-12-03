@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30T08:15:15+00:00",
+  "source_file": "data/raw/drugbank_approved.csv",
+  "source_sha256": "85ebf5960916a2410ca979e4c5a8c8c5d29d4d71bac5d70b9c336f9b847de40b",
+  "source_bytes": 2116643,
+  "rows_with_smiles": 2845,
+  "rows_written": 2845,
+  "sampled": false,
+  "sample_size": null,
+  "seed": null,
+  "sampling_method": null,
+  "columns": {
+    "smiles": "smiles",
+    "id": "id"
+  },
+  "sdf_filters": null
+}

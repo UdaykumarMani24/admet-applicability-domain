@@ -1,0 +1,9 @@
+# Stage 1 of the ADMET audit pipeline needs only these two.
+# Install with:  pip install -r requirements.txt
+#
+# Tested against the versions on the right. Record the versions you actually
+# use in environment.txt (protocol section 12) -- a run whose package versions
+# were not recorded cannot be reproduced.
+
+rdkit>=2023.3.1      # tested with 2026.09.3
+numpy>=1.24          # tested with 2.5.3

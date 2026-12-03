@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30T08:07:36+00:00",
+  "source_file": "data/raw/Chemical_Information_IMPPAT_Phytochemicals.tsv",
+  "source_sha256": "f1610d4d529f57feba65f673090227bb66b243e855d88d8b2d6816a20a948e9f",
+  "source_bytes": 9901357,
+  "rows_with_smiles": 18314,
+  "rows_written": 18314,
+  "sampled": false,
+  "sample_size": null,
+  "seed": null,
+  "sampling_method": null,
+  "columns": {
+    "smiles": "Canonical_SMILES",
+    "id": "IMPPAT_Phytochemical_identifier"
+  },
+  "sdf_filters": null
+}

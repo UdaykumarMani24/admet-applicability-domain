@@ -1,0 +1,36 @@
+{
+  "endpoint": "Solubility_AqSolDB",
+  "task": "regression",
+  "status": "built",
+  "built_utc": "2026-12-02T07:47:52Z",
+  "source_file": "data/raw/pharmabench/data/final_datasets/water_sol_reg_final_data.csv",
+  "source_sha256": "39afc80bf3f943228ef1af616de87665958ec98d5dd787f0205402e0304f838c",
+  "source_rows": 11701,
+  "smiles_column": "Smiles_unify",
+  "value_column": "value",
+  "units": "source log10 nmol/L; log10 mol/L after transform",
+  "note": "PharmaBench water_sol_reg_final_data. Offset established on 2573 compounds shared with TDC Solubility_AqSolDB: pearson +0.959, OLS slope +0.942, median offset -9.000. Those shared compounds are all removed by the leakage filter.",
+  "transform": {
+    "scale": 1.0,
+    "offset": -9.0,
+    "invert_labels": false
+  },
+  "rules": {
+    "identity": "inchikey_first_block",
+    "aggregation": "median",
+    "spread_limit": 1.0,
+    "leakage_split": "scaffold seed 1, train+valid+test removed",
+    "min_external": 100
+  },
+  "counts": {
+    "distinct_compounds": 11010,
+    "rejected": {
+      "std_mass_out_of_range": 38
+    },
+    "rejected_replicate_spread": 78,
+    "rejected_tied_vote": 0,
+    "removed_tdc_train_valid": 1915,
+    "removed_tdc_test": 602,
+    "surviving": 8415
+  }
+}

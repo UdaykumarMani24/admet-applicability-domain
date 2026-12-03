@@ -1,0 +1,37 @@
+{
+  "endpoint": "AMES",
+  "task": "classification",
+  "status": "built",
+  "built_utc": "2026-12-02T07:47:19Z",
+  "source_file": "data/raw/pharmabench/data/final_datasets/ames_cls_final_data.csv",
+  "source_sha256": "3d867fa3748c94579d6bccea569a1d8eb38c6cfbd723fe7933f7adb1097566ed",
+  "source_rows": 9139,
+  "smiles_column": "Smiles_unify",
+  "value_column": "value",
+  "units": "binary mutagenicity call",
+  "note": "PharmaBench ames_cls_final_data. Polarity confirmed on 6382 compounds shared with TDC AMES: label agreement 0.9948.",
+  "transform": {
+    "scale": 1.0,
+    "offset": 0.0,
+    "invert_labels": false
+  },
+  "rules": {
+    "identity": "inchikey_first_block",
+    "aggregation": "majority",
+    "spread_limit": null,
+    "leakage_split": "scaffold seed 1, train+valid+test removed",
+    "min_external": 100
+  },
+  "counts": {
+    "distinct_compounds": 8048,
+    "rejected": {
+      "std_mass_out_of_range": 426,
+      "std_disallowed_element": 6
+    },
+    "rejected_replicate_spread": 0,
+    "rejected_tied_vote": 8,
+    "removed_tdc_train_valid": 5068,
+    "removed_tdc_test": 1308,
+    "surviving": 1664
+  }
+}

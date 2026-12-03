@@ -1,0 +1,352 @@
+{
+  "status": "EXPLORATORY -- not pre-registered",
+  "bootstrap": {
+    "n": 2000,
+    "seed": 20261202,
+    "type": "paired over compounds"
+  },
+  "endpoints": {
+    "AMES": {
+      "n": 1664,
+      "top_decile": {
+        "threshold": 0.6738820000000001,
+        "n_positive": 167,
+        "base_rate": 0.10036057692307693,
+        "signals": {
+          "disagreement": {
+            "auroc": 0.42788971155884625,
+            "precision": 0.08383233532934131,
+            "auroc_ci95": [
+              0.3802758191987794,
+              0.4774185224437268
+            ],
+            "lift": 0.8353114131019398
+          },
+          "leverage": {
+            "auroc": 0.5547782191128765,
+            "precision": 0.1497005988023952,
+            "auroc_ci95": [
+              0.5118580766842796,
+              0.5996619190057985
+            ],
+            "lift": 1.491627523396321,
+            "auroc_diff_vs_disagreement": {
+              "median": -0.12759770225050351,
+              "ci95": [
+                -0.18201191682911133,
+                -0.07008955874797952
+              ],
+              "verdict": "other better"
+            }
+          },
+          "dissimilarity": {
+            "auroc": 0.42886571546286184,
+            "precision": 0.059880239520958084,
+            "auroc_ci95": [
+              0.3875872054506501,
+              0.47296712864220775
+            ],
+            "lift": 0.5966510093585284,
+            "auroc_diff_vs_disagreement": {
+              "median": -0.0029373371913180013,
+              "ci95": [
+                -0.05955971429704248,
+                0.05844359692818592
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "domain_verdict": {
+            "auroc": 0.4440837763351053,
+            "precision": 0.05389221556886228,
+            "auroc_ci95": [
+              0.41244649251420046,
+              0.4797664360635993
+            ],
+            "lift": 0.5369859084226756,
+            "auroc_diff_vs_disagreement": {
+              "median": -0.017504877340082575,
+              "ci95": [
+                -0.06763476829069671,
+                0.03677010634560956
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "molecular_wt": {
+            "auroc": 0.40929563718254874,
+            "precision": 0.07784431137724551,
+            "auroc_ci95": [
+              0.36439090292553217,
+              0.45719042529437276
+            ],
+            "lift": 0.775646312166087,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.018740384822453993,
+              "ci95": [
+                -0.0355528313375872,
+                0.07231818137943645
+              ],
+              "verdict": "not distinguishable"
+            }
+          }
+        }
+      },
+      "top_quartile": {
+        "threshold": 0.5063292500000001,
+        "n_positive": 416,
+        "base_rate": 0.25,
+        "signals": {
+          "disagreement": {
+            "auroc": 0.5194946529832347,
+            "precision": 0.30288461538461536,
+            "auroc_ci95": [
+              0.4860065249638411,
+              0.5543767318024314
+            ],
+            "lift": 1.2115384615384615
+          },
+          "leverage": {
+            "auroc": 0.5411591238288954,
+            "precision": 0.2548076923076923,
+            "auroc_ci95": [
+              0.5099281602720274,
+              0.571776850041619
+            ],
+            "lift": 1.0192307692307692,
+            "auroc_diff_vs_disagreement": {
+              "median": -0.020851759957435545,
+              "ci95": [
+                -0.06353592396182646,
+                0.02297264848567354
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "dissimilarity": {
+            "auroc": 0.47377438517011833,
+            "precision": 0.24278846153846154,
+            "auroc_ci95": [
+              0.43963214875299755,
+              0.5060856864228283
+            ],
+            "lift": 0.9711538461538461,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.04583745167775821,
+              "ci95": [
+                -0.0003300284426123095,
+                0.08773709454153951
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "domain_verdict": {
+            "auroc": 0.49316309942061143,
+            "precision": 0.25,
+            "auroc_ci95": [
+              0.466198449283232,
+              0.5202414889074833
+            ],
+            "lift": 1.0,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.02677586266977164,
+              "ci95": [
+                -0.014163117752643015,
+                0.06510042755387571
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "molecular_wt": {
+            "auroc": 0.47878721338757396,
+            "precision": 0.21394230769230768,
+            "auroc_ci95": [
+              0.44741574196813305,
+              0.5093762451182876
+            ],
+            "lift": 0.8557692307692307,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.04098997340594063,
+              "ci95": [
+                -0.0009370326626286534,
+                0.08096695221949672
+              ],
+              "verdict": "not distinguishable"
+            }
+          }
+        }
+      }
+    },
+    "Solubility_AqSolDB": {
+      "n": 8415,
+      "top_decile": {
+        "threshold": 2.222302800000001,
+        "n_positive": 842,
+        "base_rate": 0.10005941770647653,
+        "signals": {
+          "disagreement": {
+            "auroc": 0.7005287882033716,
+            "precision": 0.24703087885985747,
+            "auroc_ci95": [
+              0.6810994779198752,
+              0.7169890068455429
+            ],
+            "lift": 2.468841859389193
+          },
+          "leverage": {
+            "auroc": 0.7066946644112899,
+            "precision": 0.2862232779097387,
+            "auroc_ci95": [
+              0.6859758891937624,
+              0.7264525937339824
+            ],
+            "lift": 2.860533115926902,
+            "auroc_diff_vs_disagreement": {
+              "median": -0.0061920197617924555,
+              "ci95": [
+                -0.029840531591757223,
+                0.018107605424641467
+              ],
+              "verdict": "not distinguishable"
+            }
+          },
+          "dissimilarity": {
+            "auroc": 0.5249820982343512,
+            "precision": 0.12945368171021376,
+            "auroc_ci95": [
+              0.5040245594496449,
+              0.5466459913929225
+            ],
+            "lift": 1.2937680897760675,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.17443144291522422,
+              "ci95": [
+                0.14944843717839576,
+                0.200167412661252
+              ],
+              "verdict": "disagreement better"
+            }
+          },
+          "domain_verdict": {
+            "auroc": 0.5577417020650624,
+            "precision": 0.17933491686460806,
+            "auroc_ci95": [
+              0.5422634570749347,
+              0.5738648219503267
+            ],
+            "lift": 1.792284234460424,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.1421209923877732,
+              "ci95": [
+                0.11841582399472506,
+                0.16487874037228856
+              ],
+              "verdict": "disagreement better"
+            }
+          },
+          "molecular_wt": {
+            "auroc": 0.6800699635189774,
+            "precision": 0.23871733966745842,
+            "auroc_ci95": [
+              0.6630677943181922,
+              0.6980933561701782
+            ],
+            "lift": 2.385755835275134,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.01973153160601493,
+              "ci95": [
+                -0.004426130422438623,
+                0.04385866647318285
+              ],
+              "verdict": "not distinguishable"
+            }
+          }
+        }
+      },
+      "top_quartile": {
+        "threshold": 1.483771,
+        "n_positive": 2104,
+        "base_rate": 0.2500297088532383,
+        "signals": {
+          "disagreement": {
+            "auroc": 0.6977910799720206,
+            "precision": 0.45722433460076045,
+            "auroc_ci95": [
+              0.684371888596196,
+              0.7107327274338641
+            ],
+            "lift": 1.8286800264569387
+          },
+          "leverage": {
+            "auroc": 0.6481635812417572,
+            "precision": 0.42015209125475284,
+            "auroc_ci95": [
+              0.6341716850572612,
+              0.6622281101431547
+            ],
+            "lift": 1.6804086729604302,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.04957355277830183,
+              "ci95": [
+                0.03235000894987522,
+                0.06641270265513564
+              ],
+              "verdict": "disagreement better"
+            }
+          },
+          "dissimilarity": {
+            "auroc": 0.5257443247441097,
+            "precision": 0.2732889733840304,
+            "auroc_ci95": [
+              0.5119490769281291,
+              0.5402730335858572
+            ],
+            "lift": 1.0930260033396464,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.1717544978987498,
+              "ci95": [
+                0.15363997831272458,
+                0.18959062362220738
+              ],
+              "verdict": "disagreement better"
+            }
+          },
+          "domain_verdict": {
+            "auroc": 0.533047193234337,
+            "precision": 0.29134980988593157,
+            "auroc_ci95": [
+              0.5233742608990815,
+              0.5435478056754494
+            ],
+            "lift": 1.1652607652994837,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.16467737180689523,
+              "ci95": [
+                0.14854247722425756,
+                0.18004712971602232
+              ],
+              "verdict": "disagreement better"
+            }
+          },
+          "molecular_wt": {
+            "auroc": 0.6548749979666139,
+            "precision": 0.3826045627376426,
+            "auroc_ci95": [
+              0.6404235078024371,
+              0.6679268991503311
+            ],
+            "lift": 1.5302364046755048,
+            "auroc_diff_vs_disagreement": {
+              "median": 0.04338842780543878,
+              "ci95": [
+                0.026225486339729057,
+                0.05991525794901451
+              ],
+              "verdict": "disagreement better"
+            }
+          }
+        }
+      }
+    }
+  }
+}

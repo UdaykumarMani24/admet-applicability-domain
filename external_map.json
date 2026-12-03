@@ -1,0 +1,19 @@
+{
+  "Solubility_AqSolDB": {
+    "file": "data/raw/pharmabench/data/final_datasets/water_sol_reg_final_data.csv",
+    "smiles_column": "Smiles_unify",
+    "value_column": "value",
+    "units": "source log10 nmol/L; log10 mol/L after transform",
+    "transform": {"scale": 1.0, "offset": -9.0},
+    "spread_limit": 1.0,
+    "note": "PharmaBench water_sol_reg_final_data. Offset established on 2573 compounds shared with TDC Solubility_AqSolDB: pearson +0.959, OLS slope +0.942, median offset -9.000. Those shared compounds are all removed by the leakage filter."
+  },
+  "AMES": {
+    "file": "data/raw/pharmabench/data/final_datasets/ames_cls_final_data.csv",
+    "smiles_column": "Smiles_unify",
+    "value_column": "value",
+    "units": "binary mutagenicity call",
+    "transform": {"invert_labels": false},
+    "note": "PharmaBench ames_cls_final_data. Polarity confirmed on 6382 compounds shared with TDC AMES: label agreement 0.9948."
+  }
+}

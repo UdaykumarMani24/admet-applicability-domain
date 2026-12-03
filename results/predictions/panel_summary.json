@@ -1,0 +1,195 @@
+{
+  "generated": "2026-11-30T09:53:30+00:00",
+  "seed": 20261130,
+  "sample": 3000,
+  "tdc_split": {
+    "method": "scaffold",
+    "seed": 1
+  },
+  "endpoints": {
+    "Solubility_AqSolDB": {
+      "task": "regression",
+      "units": "log mol/L",
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 6986,
+      "tdc_test_n": 1996,
+      "test_performance": {
+        "rf_morgan": {
+          "r2": 0.40786603975138136,
+          "mae": 1.3667248164544972,
+          "rmse": 1.7913345819924915
+        },
+        "hgb_desc": {
+          "r2": 0.6888446277536486,
+          "mae": 0.9453102354834265,
+          "rmse": 1.2985401347058447
+        },
+        "et_maccs": {
+          "r2": 0.29485882207919756,
+          "mae": 1.4545857808342675,
+          "rmse": 1.9548109527542152
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.7949808344001827,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 1.31072043632013,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.5723156357376206,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 1.9116723634988668,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.8347165068315726,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 1.9461457760782377,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.849769047777527,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 1.795556053986068,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.7840152454055298,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.648,
+            0.5081,
+            0.6617
+          ],
+          [
+            0.648,
+            1.0,
+            0.5487,
+            0.8656
+          ],
+          [
+            0.5081,
+            0.5487,
+            1.0,
+            0.5607
+          ],
+          [
+            0.6617,
+            0.8656,
+            0.5607,
+            1.0
+          ]
+        ]
+      }
+    },
+    "hERG": {
+      "task": "classification",
+      "units": "probability of blockade",
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 458,
+      "tdc_test_n": 132,
+      "test_performance": {
+        "rf_morgan": {
+          "auroc": 0.8889977603583425,
+          "auprc": 0.9570169273508157
+        },
+        "hgb_desc": {
+          "auroc": 0.8089305711086225,
+          "auprc": 0.8977911422919521
+        },
+        "et_maccs": {
+          "auroc": 0.8688409854423292,
+          "auprc": 0.9410482594413763
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.20591043644782717,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.1793289243900038,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.3904151394181327,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.4390375440919509,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.9558240789627365,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.19626631516943846,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.42728935703263915,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.29916379176172997,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.6513063849951002,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.2548,
+            0.679,
+            0.5089
+          ],
+          [
+            0.2548,
+            1.0,
+            0.4693,
+            0.5836
+          ],
+          [
+            0.679,
+            0.4693,
+            1.0,
+            0.6591
+          ],
+          [
+            0.5089,
+            0.5836,
+            0.6591,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "panel_note": "All panel members draw on TDC data and are therefore not independent. Measured disagreement understates true uncertainty and is a lower bound on error."
+}

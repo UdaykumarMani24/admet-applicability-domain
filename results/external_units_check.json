@@ -1,0 +1,17 @@
+{
+  "Solubility_AqSolDB": {
+    "external_file": "data/raw/pharmabench/data/final_datasets/water_sol_reg_final_data.csv",
+    "external_compounds": 11010,
+    "tdc_compounds": 8454,
+    "overlap": 2573,
+    "external_not_in_tdc": 8437,
+    "pearson": 0.9589562037483292,
+    "spearman": 0.9533114083286588,
+    "slope": 0.9419936058284479,
+    "intercept": -8.66100537205974,
+    "offset_median": -9.0,
+    "offset_iqr": 0.006299999999999528,
+    "verdict": "shift",
+    "note": "same scale, constant offset -9.0000; transform = shift with offset -9.0000"
+  }
+}

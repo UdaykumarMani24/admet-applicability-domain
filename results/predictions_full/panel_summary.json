@@ -1,0 +1,824 @@
+{
+  "generated": "2026-12-02T04:46:52+00:00",
+  "seed": 20261130,
+  "sample": 0,
+  "tdc_split": {
+    "method": "scaffold",
+    "seed": 1
+  },
+  "endpoints": {
+    "Solubility_AqSolDB": {
+      "task": "regression",
+      "cell": "regression/rich",
+      "units": "log mol/L",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.0035413153456998313,
+        "sim_star": 0.29423380073680966,
+        "n_train_space": 5930,
+        "C1_mean_h": 0.0010118043844856656,
+        "C1_expected": 0.001011804384485666,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 6986,
+      "tdc_test_n": 1996,
+      "test_performance": {
+        "rf_morgan": {
+          "r2": 0.40786603975138136,
+          "mae": 1.3667248164544972,
+          "rmse": 1.7913345819924915
+        },
+        "hgb_desc": {
+          "r2": 0.6888446277536486,
+          "mae": 0.9453102354834265,
+          "rmse": 1.2985401347058447
+        },
+        "et_maccs": {
+          "r2": 0.29485882207919756,
+          "mae": 1.4545857808342675,
+          "rmse": 1.9548109527542152
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.7949808344001827,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 1.3325631040980082,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.5818530625977666,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 1.926938771430438,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.841382462224255,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 2.023493620018229,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.8835423675876093,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 1.7838828041931127,
+          "training_label_sd": 2.290205534277999,
+          "ratio": 0.7789182138866381,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.6204,
+            0.4621,
+            0.6439
+          ],
+          [
+            0.6204,
+            1.0,
+            0.5118,
+            0.8632
+          ],
+          [
+            0.4621,
+            0.5118,
+            1.0,
+            0.5363
+          ],
+          [
+            0.6439,
+            0.8632,
+            0.5363,
+            1.0
+          ]
+        ]
+      }
+    },
+    "LD50_Zhu": {
+      "task": "regression",
+      "cell": "regression/rich",
+      "units": "log(1/(mol/kg))",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.004355039402737453,
+        "sim_star": 0.27639355292810236,
+        "n_train_space": 4822,
+        "C1_mean_h": 0.0012442969722107021,
+        "C1_expected": 0.001244296972210701,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 5169,
+      "tdc_test_n": 1478,
+      "test_performance": {
+        "rf_morgan": {
+          "r2": 0.11023764395587154,
+          "mae": 0.681268457876251,
+          "rmse": 0.9930757272441382
+        },
+        "hgb_desc": {
+          "r2": 0.05441344384972968,
+          "mae": 0.7243493668453029,
+          "rmse": 1.023754909903879
+        },
+        "et_maccs": {
+          "r2": 0.14746797974981118,
+          "mae": 0.7177050471357683,
+          "rmse": 0.9720770792394213
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.3337271677462632,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.4429569678176152,
+          "training_label_sd": 0.9301620797385881,
+          "ratio": 0.4762148204774198,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.6591791565729478,
+          "training_label_sd": 0.9301620797385881,
+          "ratio": 0.7086712852863265,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.9279539839979007,
+          "training_label_sd": 0.9301620797385881,
+          "ratio": 0.9976261172232392,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.6660051686074508,
+          "training_label_sd": 0.9301620797385881,
+          "ratio": 0.7160098042210281,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.6304,
+            0.5225,
+            0.6119
+          ],
+          [
+            0.6304,
+            1.0,
+            0.487,
+            0.5823
+          ],
+          [
+            0.5225,
+            0.487,
+            1.0,
+            0.4955
+          ],
+          [
+            0.6119,
+            0.5823,
+            0.4955,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Caco2_Wang": {
+      "task": "regression",
+      "cell": "regression/poor",
+      "units": "log cm/s",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.0336,
+        "sim_star": 0.2026553502114631,
+        "n_train_space": 625,
+        "C1_mean_h": 0.009599999999999989,
+        "C1_expected": 0.0096,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 637,
+      "tdc_test_n": 182,
+      "test_performance": {
+        "rf_morgan": {
+          "r2": 0.61489021308954,
+          "mae": 0.42554514811710353,
+          "rmse": 0.5623059298811803
+        },
+        "hgb_desc": {
+          "r2": 0.6973052076786523,
+          "mae": 0.38872984286785334,
+          "rmse": 0.4985203144251476
+        },
+        "et_maccs": {
+          "r2": 0.3660184050819596,
+          "mae": 0.5282018721011845,
+          "rmse": 0.72147072033949
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.2683502067826856,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.5077056791109508,
+          "training_label_sd": 0.7550449516136505,
+          "ratio": 0.6724178183377075,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.6738479554750352,
+          "training_label_sd": 0.7550449516136505,
+          "ratio": 0.8924607124846217,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.8000451368793438,
+          "training_label_sd": 0.7550449516136505,
+          "ratio": 1.0595993459323458,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.7508794812446441,
+          "training_label_sd": 0.7550449516136505,
+          "ratio": 0.9944831491686632,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.7721,
+            0.7127,
+            0.7592
+          ],
+          [
+            0.7721,
+            1.0,
+            0.6804,
+            0.8449
+          ],
+          [
+            0.7127,
+            0.6804,
+            1.0,
+            0.667
+          ],
+          [
+            0.7592,
+            0.8449,
+            0.667,
+            1.0
+          ]
+        ]
+      }
+    },
+    "Half_Life_Obach": {
+      "task": "regression",
+      "cell": "regression/poor",
+      "units": "log10 hours",
+      "transform": "log10",
+      "endpoint_domain": {
+        "hstar": 0.0467706013363029,
+        "sim_star": 0.18378026479773832,
+        "n_train_space": 449,
+        "C1_mean_h": 0.013363028953229387,
+        "C1_expected": 0.013363028953229399,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 466,
+      "tdc_test_n": 135,
+      "test_performance": {
+        "rf_morgan": {
+          "r2": 0.14467383246488563,
+          "mae": 0.4026631238341456,
+          "rmse": 0.565972325778863
+        },
+        "hgb_desc": {
+          "r2": -0.17749802478565058,
+          "mae": 0.46964096932235616,
+          "rmse": 0.6640631945697
+        },
+        "et_maccs": {
+          "r2": -0.34770852799759444,
+          "mae": 0.5314329167506209,
+          "rmse": 0.7104398352962827
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.5133375322641553,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.21442673474353147,
+          "training_label_sd": 0.5975833760922085,
+          "ratio": 0.3588231254787197,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.37178066905687485,
+          "training_label_sd": 0.5975833760922085,
+          "ratio": 0.6221402467519582,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.49787930627771354,
+          "training_label_sd": 0.5975833760922085,
+          "ratio": 0.8331545457865777,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 1.4531035043149234,
+          "training_label_sd": 0.5975833760922085,
+          "ratio": 2.4316330782446434,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.1764,
+            0.1545,
+            0.2153
+          ],
+          [
+            0.1764,
+            1.0,
+            0.1308,
+            0.0985
+          ],
+          [
+            0.1545,
+            0.1308,
+            1.0,
+            0.1429
+          ],
+          [
+            0.2153,
+            0.0985,
+            0.1429,
+            1.0
+          ]
+        ]
+      }
+    },
+    "CYP3A4_Veith": {
+      "task": "classification",
+      "cell": "classification/rich",
+      "units": "probability of inhibition",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.002461610596647521,
+        "sim_star": 0.2810101253854227,
+        "n_train_space": 8531,
+        "C1_mean_h": 0.0007033173133278635,
+        "C1_expected": 0.0007033173133278631,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 8629,
+      "tdc_test_n": 2467,
+      "test_performance": {
+        "rf_morgan": {
+          "auroc": 0.8785507825507826,
+          "auprc": 0.8543743270798252
+        },
+        "hgb_desc": {
+          "auroc": 0.8274055944055945,
+          "auprc": 0.7707078551407841
+        },
+        "et_maccs": {
+          "auroc": 0.8457908757908758,
+          "auprc": 0.8028779482434174
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.1013450532882113,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.15691482223360217,
+          "training_label_sd": 0.4904260643507126,
+          "ratio": 0.3199561231341683,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.29980374067245763,
+          "training_label_sd": 0.4904260643507126,
+          "ratio": 0.611312820556092,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.17569196779813998,
+          "training_label_sd": 0.4904260643507126,
+          "ratio": 0.35824353673115433,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.30144490131783025,
+          "training_label_sd": 0.4904260643507126,
+          "ratio": 0.6146592182389832,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.598,
+            0.7739,
+            0.6326
+          ],
+          [
+            0.598,
+            1.0,
+            0.6189,
+            0.6859
+          ],
+          [
+            0.7739,
+            0.6189,
+            1.0,
+            0.6314
+          ],
+          [
+            0.6326,
+            0.6859,
+            0.6314,
+            1.0
+          ]
+        ]
+      }
+    },
+    "AMES": {
+      "task": "classification",
+      "cell": "classification/rich",
+      "units": "probability of mutagenicity",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.004405286343612335,
+        "sim_star": 0.29889383786148493,
+        "n_train_space": 4767,
+        "C1_mean_h": 0.001258653241032098,
+        "C1_expected": 0.0012586532410320957,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 5094,
+      "tdc_test_n": 1457,
+      "test_performance": {
+        "rf_morgan": {
+          "auroc": 0.8653615308572236,
+          "auprc": 0.9058060354243602
+        },
+        "hgb_desc": {
+          "auroc": 0.8132541700010983,
+          "auprc": 0.8571812060804344
+        },
+        "et_maccs": {
+          "auroc": 0.845902179541496,
+          "auprc": 0.8848378141088749
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.13931144108536442,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.15801758773626576,
+          "training_label_sd": 0.49956539035896524,
+          "ratio": 0.3163101183264946,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.27854000700102,
+          "training_label_sd": 0.49956539035896524,
+          "ratio": 0.5575646599554738,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.18827607629285467,
+          "training_label_sd": 0.49956539035896524,
+          "ratio": 0.3768797437259774,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.23689937522891302,
+          "training_label_sd": 0.49956539035896524,
+          "ratio": 0.4742109437539053,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.5086,
+            0.7629,
+            0.6179
+          ],
+          [
+            0.5086,
+            1.0,
+            0.5292,
+            0.38
+          ],
+          [
+            0.7629,
+            0.5292,
+            1.0,
+            0.5311
+          ],
+          [
+            0.6179,
+            0.38,
+            0.5311,
+            1.0
+          ]
+        ]
+      }
+    },
+    "hERG": {
+      "task": "classification",
+      "cell": "classification/poor",
+      "units": "probability of blockade",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.0481651376146789,
+        "sim_star": 0.18483752482336627,
+        "n_train_space": 436,
+        "C1_mean_h": 0.013761467889908252,
+        "C1_expected": 0.013761467889908258,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 458,
+      "tdc_test_n": 132,
+      "test_performance": {
+        "rf_morgan": {
+          "auroc": 0.8889977603583425,
+          "auprc": 0.9570169273508157
+        },
+        "hgb_desc": {
+          "auroc": 0.8089305711086225,
+          "auprc": 0.8977911422919521
+        },
+        "et_maccs": {
+          "auroc": 0.8688409854423292,
+          "auprc": 0.9410482594413763
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.20591043644782717,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.1574737713384368,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.3428345126193262,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.4274857396447371,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.9306747654365946,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.16381587596259584,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.3566418427500781,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.28078534136791006,
+          "training_label_sd": 0.4593288176715489,
+          "ratio": 0.6112948514558268,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.2221,
+            0.6021,
+            0.3692
+          ],
+          [
+            0.2221,
+            1.0,
+            0.3913,
+            0.5178
+          ],
+          [
+            0.6021,
+            0.3913,
+            1.0,
+            0.5019
+          ],
+          [
+            0.3692,
+            0.5178,
+            0.5019,
+            1.0
+          ]
+        ]
+      }
+    },
+    "DILI": {
+      "task": "classification",
+      "cell": "classification/poor",
+      "units": "probability of liver injury",
+      "transform": null,
+      "endpoint_domain": {
+        "hstar": 0.06542056074766354,
+        "sim_star": 0.16431696823401892,
+        "n_train_space": 321,
+        "C1_mean_h": 0.018691588785046696,
+        "C1_expected": 0.018691588785046728,
+        "C1_pass": true
+      },
+      "models": [
+        "rf_morgan",
+        "hgb_desc",
+        "et_maccs",
+        "admet_ai"
+      ],
+      "tdc_train_n": 332,
+      "tdc_test_n": 96,
+      "test_performance": {
+        "rf_morgan": {
+          "auroc": 0.8827301878149336,
+          "auprc": 0.9243960183451101
+        },
+        "hgb_desc": {
+          "auroc": 0.7737059092991297,
+          "auprc": 0.8256221066070255
+        },
+        "et_maccs": {
+          "auroc": 0.8712780577187358,
+          "auprc": 0.9070860154496427
+        },
+        "admet_ai": {
+          "note": "pre-trained; not evaluated here"
+        }
+      },
+      "reference_median_disagreement": 0.16135334417019553,
+      "check_C5": {
+        "rf_morgan": {
+          "prediction_sd": 0.15386057752180335,
+          "training_label_sd": 0.49710698005156456,
+          "ratio": 0.3095120038464225,
+          "pass": true
+        },
+        "hgb_desc": {
+          "prediction_sd": 0.44610380631113805,
+          "training_label_sd": 0.49710698005156456,
+          "ratio": 0.8974000048538123,
+          "pass": true
+        },
+        "et_maccs": {
+          "prediction_sd": 0.24130790407728572,
+          "training_label_sd": 0.49710698005156456,
+          "ratio": 0.48542449364170065,
+          "pass": true
+        },
+        "admet_ai": {
+          "prediction_sd": 0.32955570772836457,
+          "training_label_sd": 0.49710698005156456,
+          "ratio": 0.662947254722072,
+          "pass": true
+        }
+      },
+      "predictor_correlation": {
+        "models": [
+          "rf_morgan",
+          "hgb_desc",
+          "et_maccs",
+          "admet_ai"
+        ],
+        "matrix": [
+          [
+            1.0,
+            0.5584,
+            0.7793,
+            0.7731
+          ],
+          [
+            0.5584,
+            1.0,
+            0.6461,
+            0.6548
+          ],
+          [
+            0.7793,
+            0.6461,
+            1.0,
+            0.8248
+          ],
+          [
+            0.7731,
+            0.6548,
+            0.8248,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "panel_note": "All panel members draw on TDC data and are therefore not independent. Measured disagreement understates true uncertainty and is a lower bound on error."
+}

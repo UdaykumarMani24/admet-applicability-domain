@@ -1,0 +1,17 @@
+{
+  "generated": "2026-11-30T07:52:47+00:00",
+  "source_file": "data/raw/coconut_csv_lite-11-2026.csv",
+  "source_sha256": "ae677efbbb51b3137accb1cc679d25cc9a3840d6d926f57ff46d33057c9fef28",
+  "source_bytes": 576924886,
+  "rows_with_smiles": 738793,
+  "rows_written": 20000,
+  "sampled": true,
+  "sample_size": 20000,
+  "seed": 20261130,
+  "sampling_method": "reservoir",
+  "columns": {
+    "smiles": "canonical_smiles",
+    "id": "identifier"
+  },
+  "sdf_filters": null
+}

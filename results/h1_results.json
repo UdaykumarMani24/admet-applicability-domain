@@ -1,0 +1,168 @@
+{
+  "generated": "2026-11-30T08:40:48+00:00",
+  "seed": 20261130,
+  "bootstrap_resamples": 2000,
+  "hstar": 0.00854353132628153,
+  "sim_star": 0.21910835529204403,
+  "reference": {
+    "file": "reference_domain.csv",
+    "n": 2458,
+    "verdicts": {
+      "inside": 2098,
+      "edge": 140,
+      "outside": 220,
+      "n": 2458,
+      "pct_outside": 8.95
+    },
+    "spearman_h_vs_MW": {
+      "rho": 0.3259746106152878,
+      "p": 6.022856949505477e-62
+    }
+  },
+  "query_sets": {
+    "coconut_sample": {
+      "file": "coconut_sample_domain.csv",
+      "n_raw": 18085,
+      "n_overlap_with_reference_excluded": 66,
+      "n_analysed": 18019,
+      "verdicts": {
+        "inside": 9184,
+        "edge": 2890,
+        "outside": 5945,
+        "n": 18019,
+        "pct_outside": 32.99
+      },
+      "enrichment_vs_reference": 3.69,
+      "leverage": {
+        "cliffs_delta": 0.1856175817669361,
+        "ci95": [
+          0.16367222967023637,
+          0.20715046749541252
+        ],
+        "p_raw": 1.5169585339042047e-50,
+        "magnitude": "small",
+        "verdict": "weak",
+        "p_holm": 3.0339170678084094e-50
+      },
+      "similarity": {
+        "cliffs_delta": -0.5340290835760517,
+        "ci95": [
+          -0.55407726603656,
+          -0.5133184460476603
+        ],
+        "p_raw": 0.0,
+        "magnitude": "large",
+        "verdict": "supported",
+        "p_holm": 0.0
+      },
+      "size_matched": {
+        "n_pairs": 2449,
+        "cliffs_delta_h": 0.011262002924169234,
+        "ci95": [
+          -0.02135523436787478,
+          0.04640012314923909
+        ],
+        "wilcoxon_p": 0.26166825556943996,
+        "verdict": "refuted",
+        "cliffs_delta_sim": -0.5730152772750305,
+        "ci95_sim": [
+          -0.59721088481878,
+          -0.5471886634339297
+        ],
+        "verdict_sim": "supported",
+        "pct_outside_query": 25.6,
+        "pct_outside_reference": 8.7,
+        "mean_MW_query": 357.7336370355247,
+        "mean_MW_reference": 356.8003926908943
+      },
+      "spearman_h_vs_MW": {
+        "rho": 0.6918928439838721,
+        "p": 0.0
+      },
+      "median_MW": {
+        "query": 413.382,
+        "reference": 334.879
+      }
+    },
+    "imppat": {
+      "file": "imppat_domain.csv",
+      "n_raw": 17347,
+      "n_overlap_with_reference_excluded": 178,
+      "n_analysed": 17169,
+      "verdicts": {
+        "inside": 10522,
+        "edge": 2250,
+        "outside": 4397,
+        "n": 17169,
+        "pct_outside": 25.61
+      },
+      "enrichment_vs_reference": 2.86,
+      "leverage": {
+        "cliffs_delta": 0.15632004358528184,
+        "ci95": [
+          0.1325653440376222,
+          0.1813575257523436
+        ],
+        "p_raw": 3.753762787171091e-36,
+        "magnitude": "small",
+        "verdict": "weak",
+        "p_holm": 3.753762787171091e-36
+      },
+      "similarity": {
+        "cliffs_delta": -0.4482019578401685,
+        "ci95": [
+          -0.4705816011752406,
+          -0.4259289549195545
+        ],
+        "p_raw": 9.502353393118493e-284,
+        "magnitude": "medium",
+        "verdict": "supported",
+        "p_holm": 2.850706017935548e-283
+      },
+      "size_matched": {
+        "n_pairs": 2434,
+        "cliffs_delta_h": 0.14716283086296644,
+        "ci95": [
+          0.1144193351986274,
+          0.17779703819284323
+        ],
+        "wilcoxon_p": 6.856364266405813e-24,
+        "verdict": "refuted",
+        "cliffs_delta_sim": -0.49608261218603333,
+        "ci95_sim": [
+          -0.5272390239546713,
+          -0.46984510637105537
+        ],
+        "verdict_sim": "supported",
+        "pct_outside_query": 21.9,
+        "pct_outside_reference": 8.38,
+        "mean_MW_query": 353.8889151602301,
+        "mean_MW_reference": 354.24854589153654
+      },
+      "spearman_h_vs_MW": {
+        "rho": 0.6222449096195344,
+        "p": 0.0
+      },
+      "median_MW": {
+        "query": 311.378,
+        "reference": 334.879
+      }
+    }
+  },
+  "h1_decision": {
+    "coconut_sample": {
+      "h1": "weak_or_mixed",
+      "leverage": "weak",
+      "similarity": "supported",
+      "size_matched_leverage": "refuted",
+      "size_matched_similarity": "supported"
+    },
+    "imppat": {
+      "h1": "weak_or_mixed",
+      "leverage": "weak",
+      "similarity": "supported",
+      "size_matched_leverage": "refuted",
+      "size_matched_similarity": "supported"
+    }
+  }
+}
